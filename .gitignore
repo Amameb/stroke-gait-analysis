@@ -1,0 +1,15 @@
+# Datasets
+Data/
+Dataset/
+Datasets/
+*.mat
+*.csv
+*.xlsx
+
+# Unity generated folders
+Library/
+Temp/
+Obj/
+Logs/
+Build/
+UserSettings/
